@@ -1,0 +1,609 @@
+#about {
+    padding: 100px 0; 
+    background-color: var(--container-bg-color); 
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px; 
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 400px; 
+    height: auto; 
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border-radius: 0; /* Sharp edges */
+    border: none;
+    box-shadow: 10px 10px 0px var(--accent-gold); 
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.about-image:hover {
+    transform: translate(-5px, -5px);
+    box-shadow: 15px 15px 0px var(--accent-gold);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 280px; 
+    max-width: 100%; 
+    text-align: left; 
+}
+
+.about-text p {
+    margin-bottom: 16px;
+    font-size: 1.05rem; /* Increased for better visibility */
+    color: var(--text-dark); 
+    text-align: left;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .about-text p {
+        text-align: center;
+        font-size: 1rem;
+    }
+}
+
+#investments {
+    padding: 120px 0; 
+    background-color: var(--section-alt-bg); 
+    border-top: none;
+}
+
+.wallet-info {
+    text-align: center;
+    margin-bottom: 25px; /* Reduced margin */
+    color: var(--text-dark); 
+    font-size: 1.1em; /* Smaller for mobile */
+    font-family: var(--font-heading);
+    letter-spacing: 1px;
+}
+
+.wallet-info span {
+    color: var(--accent-gold); 
+}
+
+/* Top Investors Section */
+#top-investors {
+    padding: 30px 0;
+    text-align: center;
+    border-top: none; /* Removed unwanted barrier lines */
+}
+
+#top-investors h2 {
+    margin-bottom: 30px; /* Reduced margin */
+    font-size: 1.5em; /* Smaller for mobile */
+}
+
+.top-investors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Smaller min-width for mobile */
+    gap: 20px; /* Reduced gap for mobile */
+    max-width: 90%; /* More width for mobile */
+    margin: 0 auto;
+}
+
+.investor-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    border-radius: 0px;
+    padding: clamp(15px, 5vw, 25px);
+    box-shadow: 
+        inset 0 1px 1px var(--glass-highlight),
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        5px 5px 0px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.investor-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+.investor-card:hover {
+    transform: translateY(-3px); /* Reduced hover effect for mobile */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.investor-avatar {
+    width: 80px; /* Smaller for mobile */
+    height: 80px; /* Smaller for mobile */
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--accent-gold); /* Thinner border for mobile */
+    margin-bottom: 12px; /* Reduced margin */
+}
+
+.investor-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.investor-card p {
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 0;
+}
+
+.investor-card .impact-value {
+    font-weight: bold;
+    color: var(--success-green); /* Use success green for impact values */
+}
+
+#faqs {
+    padding: 30px 0;
+    background-color: var(--container-bg-color);
+    border-top: none; /* Removed unwanted barrier lines */
+}
+
+#faqs h2 {
+    margin-bottom: 30px; /* Reduced margin */
+    font-size: 1.5em; /* Smaller for mobile */
+}
+
+.faq-items {
+    max-width: 95%; /* More width for mobile */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Reduced gap for mobile */
+}
+
+.faq-item {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 0px;
+    padding: 15px;
+    box-shadow: 
+        inset 0 1px 1px var(--glass-highlight),
+        5px 5px 0px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h3 {
+    margin-top: 0;
+    margin-bottom: 0; /* Remove bottom margin as content is hidden */
+    font-size: 1em; /* Smaller for mobile */
+    color: var(--text-dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 12px; /* Reduced padding */
+    text-align: left; /* Aligned to left */
+    user-select: none; /* Prevent text selection on click */
+}
+
+.faq-item h3::after {
+    content: '\25B6'; /* Right-pointing triangle */
+    font-size: 0.7em; /* Smaller icon for mobile */
+    color: var(--accent-gold);
+    transition: transform 0.3s ease;
+}
+
+.faq-item.active h3::after {
+    transform: rotate(90deg); /* Rotate to point down when active */
+}
+
+.faq-answer-content {
+    max-height: 0; /* Hidden by default using max-height */
+    padding-top: 0; /* Reset padding-top for transition */
+    overflow: hidden; /* For smooth slide effect */
+    transition: max-height 0.4s ease-out, padding-top 0.4s ease-out; /* Transition max-height and padding-top */
+}
+
+.faq-item.active .faq-answer-content {
+    max-height: 500px; /* Or a sufficiently large value to ensure content fits */
+    padding-top: 12px; /* Reduced padding */
+}
+
+.faq-item p {
+    margin: 0 0 12px 0; /* Reduced margin */
+    font-size: 0.85em; /* Smaller for mobile */
+    color: var(--text-dark);
+    line-height: 1.5;
+    text-align: left; /* Aligned to left */
+}
+
+.faq-feedback {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Reduced gap */
+    margin-top: 0; /* Adjust margin as it's inside faq-answer-content */
+    padding-top: 12px; /* Reduced padding */
+    border-top: 1px dashed var(--border-light);
+    justify-content: flex-start; /* Aligned to left */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.faq-feedback p {
+    margin: 0;
+    font-size: 0.8em; /* Smaller for mobile */
+    color: var(--text-dark); /* Changed from #666 for theme adaptability */
+    font-weight: bold;
+    flex-shrink: 0; /* Prevent text from shrinking */
+    text-align: left; /* Consistent alignment */
+}
+
+.faq-feedback .feedback-btn {
+    width: 60px; /* Smaller for mobile */
+    height: 30px; /* Smaller for mobile */
+    display: grid; /* Use grid for perfect centering of text */
+    place-items: center;
+    background-color: var(--primary-dark-blue);
+    color: var(--text-light);
+    border: none;
+    border-radius: var(--btn-border-radius); /* Use variable for rounded corners */
+    cursor: pointer;
+    font-size: 0.75em; /* Smaller for mobile */
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease, opacity 0.3s ease, box-shadow 0.3s ease; /* Add box-shadow to transition */
+    flex-shrink: 0; /* Prevent buttons from shrinking */
+    box-shadow: var(--btn-shadow); /* Apply subtle shadow */
+}
+
+.faq-feedback .feedback-btn:hover:not(:disabled) {
+    background-color: var(--accent-gold);
+    transform: translateY(-2px); /* Reduced hover effect */
+    box-shadow: var(--btn-hover-shadow); /* Enhanced shadow on hover */
+}
+
+.faq-feedback .feedback-btn:focus-visible {
+    outline: 2px solid var(--btn-focus-outline-color); /* Accessible focus outline */
+    outline-offset: 2px;
+}
+
+.faq-feedback .feedback-btn:disabled {
+    cursor: not-allowed;
+    background-color: #ccc;
+    box-shadow: none; /* No shadow when disabled */
+}
+
+.faq-feedback .feedback-message {
+    margin-left: 8px; /* Reduced margin */
+    font-size: 0.8em; /* Smaller for mobile */
+    color: var(--success-green);
+    opacity: 0;
+    transition: opacity 0.5s ease-in;
+}
+
+/* Top Team Section */
+#top-team {
+    padding: 30px 0;
+    text-align: center;
+    border-top: none; /* Removed unwanted barrier lines */
+    overflow: hidden;
+}
+
+#top-team h2 {
+    margin-bottom: 30px;
+    font-size: 1.5em;
+}
+
+.team-scroll-container {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.team-scroll-wrapper {
+    overflow-x: auto; /* Allow horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+    scroll-snap-type: x mandatory; /* Snap to individual cards */
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    padding: 0; /* Remove padding that creates empty space */
+}
+
+.top-team-grid {
+    display: flex;
+    gap: 20px;
+    padding: 0; /* Remove padding that creates empty space */
+    margin: 0; /* Remove any default margins */
+}
+
+.team-card {
+    flex: 0 0 280px;
+    scroll-snap-align: center; /* Snap cards to the center of the scroll area */
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 0px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 
+        inset 0 1px 1px var(--glass-highlight),
+        10px 10px 0px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 0; /* Remove any default margins */
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.team-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent-gold);
+    margin: 0 auto 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.team-card h3 {
+    font-size: 1.3em;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.team-role {
+    font-size: 0.95em;
+    color: var(--accent-gold);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.team-bio {
+    font-size: 0.85em;
+    color: var(--text-dark);
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.team-scroll-indicators {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.team-scroll-btn {
+    background: var(--primary-dark-blue);
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.team-scroll-btn:hover {
+    background: var(--accent-gold);
+    color: var(--primary-dark-blue);
+    transform: scale(1.1);
+}
+
+.team-dots {
+    display: flex;
+    gap: 10px;
+}
+
+.team-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background: var(--soft-grey);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.team-dot.active {
+    background: var(--accent-gold);
+    transform: scale(1.3);
+}
+
+/* Dark theme adjustments */
+body.dark-theme .team-card {
+    background: linear-gradient(135deg, var(--primary-dark-blue) 0%, #0f1e2e 100%);
+    border-color: rgba(212, 175, 55, 0.3);
+}
+
+body.dark-theme .team-avatar {
+    border-color: var(--accent-gold);
+}
+
+body.dark-theme .team-role {
+    color: var(--accent-gold);
+}
+
+/* Responsive adjustments for dashboard */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .about-text {
+        min-width: 280px;
+        max-width: 100%;
+    }
+
+    .about-text p {
+        font-size: 0.8em; /* Even smaller for very small screens */
+    }
+
+    #investments {
+        padding: 20px 0; /* Even less padding */
+    }
+
+    .wallet-info {
+        font-size: 1em; /* Even smaller */
+        margin-bottom: 20px; /* Even less margin */
+    }
+
+    #top-investors {
+        padding: 20px 0; /* Even less padding */
+    }
+
+    #top-investors h2 {
+        font-size: 1.3em; /* Even smaller */
+        margin-bottom: 25px; /* Even less margin */
+    }
+
+    .top-investors-grid {
+        grid-template-columns: 1fr; /* Stack on small screens */
+        gap: 15px; /* Even less gap */
+        max-width: 100%; /* Full width */
+    }
+
+    .investor-avatar {
+        width: 70px; /* Even smaller */
+        height: 70px; /* Even smaller */
+    }
+
+    .investor-card h3 {
+        font-size: 1.1em; /* Even smaller */
+        margin-bottom: 6px; /* Even less margin */
+    }
+
+    .investor-card p {
+        font-size: 0.8em; /* Even smaller */
+    }
+
+    #faqs {
+        padding: 20px 0; /* Even less padding */
+    }
+
+    #faqs h2 {
+        font-size: 1.3em; /* Even smaller */
+        margin-bottom: 25px; /* Even less margin */
+    }
+
+    .faq-items {
+        gap: 10px; /* Even less gap */
+        max-width: 100%; /* Full width */
+    }
+
+    .faq-item {
+        padding: 12px; /* Even less padding */
+        border-radius: 5px; /* Even smaller radius */
+    }
+
+    .faq-item h3 {
+        font-size: 0.9em; /* Even smaller */
+        padding-right: 10px; /* Even less padding */
+    }
+
+    .faq-item h3::after {
+        font-size: 0.6em; /* Even smaller icon */
+    }
+
+    .faq-item.active .faq-answer-content {
+        padding-top: 10px; /* Even less padding */
+    }
+
+    .faq-item p {
+        font-size: 0.8em; /* Even smaller */
+        margin-bottom: 10px; /* Even less margin */
+    }
+
+    .faq-feedback {
+        gap: 6px; /* Even less gap */
+        padding-top: 10px; /* Even less padding */
+    }
+
+    .faq-feedback p {
+        font-size: 0.75em; /* Even smaller */
+    }
+
+    .faq-feedback .feedback-btn {
+        width: 50px; /* Even smaller */
+        height: 25px; /* Even smaller */
+        font-size: 0.7em; /* Even smaller */
+    }
+
+    .faq-feedback .feedback-message {
+        margin-left: 6px; /* Even less margin */
+        font-size: 0.75em; /* Even smaller */
+    }
+
+    #top-team {
+        padding: 15px 0;
+    }
+
+    #top-team h2 {
+        font-size: 1.1em;
+        margin-bottom: 20px;
+    }
+
+    .team-card {
+        flex: 0 0 200px;
+        padding: 15px;
+    }
+
+    .team-avatar {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 12px;
+    }
+
+    .team-card h3 {
+        font-size: 1em;
+    }
+
+    .team-role {
+        font-size: 0.85em;
+        margin-bottom: 10px;
+    }
+
+    .team-bio {
+        font-size: 0.75em;
+    }
+
+    .team-scroll-indicators {
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .team-scroll-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1.1em;
+    }
+
+    .team-dot {
+        width: 8px;
+        height: 8px;
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Jason Momoa Investments",
+    "short_name": "Jason Momoa Invest",
+    "description": "Invest in sustainable ventures and creative frontiers with Jason Momoa.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#F5F5F5",
+    "theme_color": "#F5F5F5",
+    "icons": [
+        {
+            "src": "/pwa_icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/pwa_icon.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
+

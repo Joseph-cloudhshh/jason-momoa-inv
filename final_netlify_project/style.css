@@ -1,0 +1,16 @@
+/*
+ * style.css has been refactored into smaller, more manageable files.
+ * Please refer to the following files for corresponding styles:
+ *
+ * - _variables.css: Defines all CSS custom properties (variables).
+ * - _base.css: Contains global styles for body, containers, headings, and primary buttons.
+ * - _header.css: Styles for the main floating header.
+ * - _hero.css: Styles specific to the hero section.
+ * - _sections.css: General styles for the 'About' and 'Investments' content sections.
+ * - _cards.css: Styles for individual investment cards and their interactive elements.
+ * - _notifications.css: Styles for the global notification message.
+ * - _footer.css: Styles for the website footer.
+ * - login-page.css: Styles specific to the login page.
+ * - dashboard-page.css: Styles specific to the dashboard page.
+ * - _responsive.css: All media queries for responsive design.
+ */

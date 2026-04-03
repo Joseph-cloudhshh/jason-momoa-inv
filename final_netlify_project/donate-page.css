@@ -1,0 +1,238 @@
+/* Recreated Donate Page Styles */
+.donate-page-recreated {
+    padding-top: 60px; /* Aligned with fixed header */
+    color: var(--text-dark);
+}
+
+.donate-hero-new {
+    padding: 80px 0 60px;
+    background: var(--container-bg-color);
+    text-align: center;
+}
+
+.eyebrow {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color: var(--accent-gold);
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 0.85em;
+}
+
+.lead {
+    font-size: 1.3em;
+    max-width: 850px;
+    margin: 0 auto;
+    opacity: 0.9;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+.donate-grid-section {
+    padding: 80px 0;
+    background: var(--section-alt-bg);
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.impact-item {
+    padding: 40px;
+    background: var(--container-bg-color);
+    border-left: 4px solid var(--accent-gold);
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.impact-item:hover {
+    transform: translateY(-5px);
+}
+
+.impact-number {
+    font-family: var(--font-heading);
+    font-size: 3.5em;
+    font-weight: 900;
+    color: var(--accent-gold);
+    opacity: 0.15;
+    margin-bottom: -25px;
+    line-height: 1;
+}
+
+.impact-item h3 {
+    text-align: left;
+    margin: 20px 0 15px;
+    font-size: 1.4em;
+    color: var(--text-dark);
+}
+
+.impact-item p {
+    text-align: left;
+    opacity: 0.8;
+    font-size: 0.95em;
+    color: var(--text-dark);
+}
+
+.donation-logistics {
+    padding: 100px 0;
+    background: var(--container-bg-color);
+}
+
+.logistics-flex {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.logistics-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.logistics-content h2 {
+    text-align: left;
+    padding-top: 0;
+    margin-top: 0;
+    font-size: 2.2em;
+}
+
+.logistics-content h2::after {
+    left: 30px;
+}
+
+.logistics-content p {
+    text-align: left;
+    font-size: 1.1em;
+    margin: 30px 0;
+    color: var(--text-dark);
+}
+
+.method-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.method-tags span {
+    padding: 8px 16px;
+    border: 1px solid var(--accent-gold);
+    font-family: var(--font-heading);
+    font-size: 0.75em;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    background: rgba(212, 175, 55, 0.05);
+}
+
+.logistics-cta {
+    flex: 0 0 380px;
+    width: 100%;
+}
+
+.cta-box {
+    padding: 50px 40px;
+    background: var(--primary-dark-blue);
+    color: var(--text-light);
+    text-align: center;
+    border: 1px solid var(--accent-gold);
+    box-shadow: 15px 15px 0px var(--accent-gold);
+}
+
+.cta-box h3 {
+    color: var(--accent-gold);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.cta-box p {
+    color: var(--text-light) !important;
+    font-size: 0.95em;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.btn-primary.full-width {
+    width: 100%;
+    margin: 20px 0;
+    display: block;
+}
+
+.note {
+    display: block;
+    font-size: 0.75em;
+    opacity: 0.7;
+    margin-top: 15px;
+}
+
+/* Dark Theme Overrides */
+body.dark-theme .impact-item {
+    background: var(--soft-grey);
+    border-color: var(--accent-gold);
+}
+
+body.dark-theme .cta-box {
+    background: #080808;
+    box-shadow: 15px 15px 0px rgba(212, 175, 55, 0.3);
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 992px) {
+    .logistics-flex {
+        gap: 40px;
+    }
+    .logistics-cta {
+        flex: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .donate-hero-new {
+        padding: 50px 0 30px;
+    }
+    .lead {
+        font-size: 1.1em;
+        padding: 0 15px;
+    }
+    .impact-grid {
+        padding: 0 10px;
+    }
+    .impact-item {
+        padding: 30px 25px;
+    }
+    .logistics-content h2 {
+        font-size: 1.8em;
+        text-align: center;
+    }
+    .logistics-content h2::after {
+        left: 50%;
+    }
+    .logistics-content p {
+        text-align: center;
+        font-size: 1em;
+    }
+    .method-tags {
+        justify-content: center;
+    }
+    .cta-box {
+        padding: 35px 25px;
+        box-shadow: 10px 10px 0px var(--accent-gold);
+    }
+}
+
+@media (max-width: 480px) {
+    .eyebrow {
+        font-size: 0.75em;
+        letter-spacing: 3px;
+    }
+    .impact-number {
+        font-size: 2.5em;
+    }
+    .impact-item h3 {
+        font-size: 1.2em;
+    }
+}

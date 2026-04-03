@@ -1,0 +1,7 @@
+/* Dashboard specific styles - Refactored into modular components */
+
+/* Import dashboard component styles */
+@import url('_dashboard-cards.css');
+@import url('_dashboard-tables.css');
+@import url('_dashboard-layout.css');
+@import url('_dashboard-comments.css');

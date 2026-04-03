@@ -1,0 +1,111 @@
+:root {
+    --primary-dark-blue: #1A2E44; /* Main background, deep professional blue */
+    --accent-gold: #D4AF37;     /* Gold for highlights, buttons, and important text */
+    --light-white: #F8F8F8;     /* Soft white for primary backgrounds, card backgrounds */
+    --soft-grey: #E0E0E0;       /* Slightly darker grey for subtle contrast, borders */
+    --text-dark: #1A2E44;       
+    --text-light: #FFFFFF;      
+    --border-light: #CCC;       /* Light border color */
+    --success-green: #4CAF50;   /* Green for positive values/notifications */
+    --error-red: #F44336;       /* Red for negative values/notifications */
+    --table-header-bg: #D9D9D9; /* Slightly darker grey for table headers */
+    --header-bg-rgba: rgba(255, 255, 255, 0.3); 
+    --glass-bg: rgba(255, 255, 255, 0.4);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-highlight: rgba(255, 255, 255, 0.7);
+    --glass-button-bg: rgba(212, 175, 55, 0.15);
+    --glass-button-border: rgba(212, 175, 55, 0.4);
+    --container-bg-color: var(--light-white); 
+    --section-alt-bg: var(--soft-grey); 
+
+    --font-heading: 'Syne', sans-serif;
+    --font-logo: 'Unbounded', sans-serif;
+    --font-rare: 'Syne', sans-serif;
+    --font-body: 'Outfit', sans-serif;
+    
+    --font-size-base: 16px;
+    --font-size-mobile: 15px;
+
+    /* 2026 Sleek Edges */
+    --btn-border-radius: 4px; 
+    --btn-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); 
+    --btn-hover-shadow: 0 12px 40px rgba(212, 175, 55, 0.25); 
+    --btn-focus-outline-color: var(--accent-gold); /* Outline for accessibility */
+
+    --header-height: 64px;
+    --touch-target: 48px;
+}
+
+@media (max-width: 480px) {
+    :root {
+        --header-height: 56px;
+    }
+}
+
+/* Dark Theme Overrides - Full Black Edition */
+body.dark-theme {
+    --primary-dark-blue: #000000; 
+    --accent-gold: #FFD700;     
+    --light-white: #000000;     
+    --soft-grey: #0a0a0a;       
+    --text-dark: #FFFFFF;       
+    --text-light: #FFFFFF; 
+    --border-light: #222222;    
+    --success-green: #00FF41;   
+    --error-red: #FF3131;       
+    --table-header-bg: #000000; 
+    --header-bg-rgba: rgba(0, 0, 0, 0.85); 
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-highlight: rgba(255, 255, 255, 0.08);
+    --container-bg-color: #000000; 
+    --section-alt-bg: #080808; 
+
+    background-color: #000000; 
+    color: #FFFFFF; 
+}
+
+.theme-toggle-btn {
+    background-color: var(--primary-dark-blue);
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    flex-shrink: 0; /* Prevent it from shrinking */
+    margin-left: 15px; /* Space it from the nav */
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--accent-gold);
+    color: var(--primary-dark-blue);
+    border-color: var(--primary-dark-blue);
+    transform: rotate(20deg);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.theme-toggle-btn svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+body.dark-theme .theme-toggle-btn {
+    background-color: var(--accent-gold);
+    color: var(--primary-dark-blue);
+    border-color: var(--primary-dark-blue);
+}
+
+body.dark-theme .theme-toggle-btn:hover {
+    background-color: var(--primary-dark-blue);
+    color: var(--accent-gold);
+    border-color: var(--accent-gold);
+    transform: rotate(20deg);
+}

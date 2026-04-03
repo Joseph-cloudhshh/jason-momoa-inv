@@ -1,0 +1,173 @@
+/* _investments-page.css */
+
+.investments-page-container {
+    padding-top: 50px;
+}
+
+.investments-hero {
+    padding: 80px 0 40px;
+    background: linear-gradient(135deg, var(--primary-dark-blue) 0%, #000 100%);
+    color: #fff;
+    text-align: center;
+}
+
+.investments-hero h1 {
+    color: #fff;
+    font-size: 3.5em;
+    margin: 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.investments-hero .lead {
+    font-size: 1.2em;
+    opacity: 0.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.market-overview {
+    background: var(--accent-gold);
+    padding: 20px 0;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+}
+
+.overview-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #000;
+}
+
+.overview-card .label {
+    font-size: 0.7em;
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 2px;
+    opacity: 0.6;
+}
+
+.overview-card .value {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.sentiment-bar {
+    width: 100px;
+    height: 6px;
+    background: rgba(0,0,0,0.1);
+    border-radius: 3px;
+    margin: 8px 0;
+    overflow: hidden;
+}
+
+.sentiment-bar .fill {
+    height: 100%;
+    background: var(--success-green);
+}
+
+.browser-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    border-radius: 0;
+    border: 1px solid var(--border-light);
+    background: var(--container-bg-color);
+    color: var(--text-dark);
+}
+
+.search-box svg {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+}
+
+.filter-chips {
+    display: flex;
+    gap: 10px;
+}
+
+.chip {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1px solid var(--border-light);
+    background: var(--container-bg-color);
+    color: var(--text-dark);
+    cursor: pointer;
+    font-size: 0.8em;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.chip.active {
+    background: var(--primary-dark-blue);
+    color: #fff;
+    border-color: var(--primary-dark-blue);
+}
+
+.investment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    padding-bottom: 100px;
+}
+
+/* Enhancing existing cards for this page */
+.investment-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.investment-card .investment-details {
+    margin-top: auto;
+}
+
+body.dark-theme .market-overview {
+    background: #111;
+    border-top: 1px solid var(--accent-gold);
+    border-bottom: 1px solid var(--accent-gold);
+}
+
+body.dark-theme .overview-card {
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .investments-hero h1 {
+        font-size: 2.2em;
+    }
+    .browser-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-box {
+        max-width: 100%;
+    }
+    .filter-chips {
+        justify-content: center;
+    }
+}

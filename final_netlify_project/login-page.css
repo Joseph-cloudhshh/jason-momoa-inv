@@ -1,0 +1,284 @@
+/* Advanced Login - Reframe 2026 */
+.auth-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+.auth-visual-side {
+    flex: 1.2;
+    background: url('jason_mamoa_hero.png') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px;
+}
+
+.auth-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 100%);
+}
+
+.auth-quote {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.quote-mark {
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    color: var(--accent-gold);
+    line-height: 0;
+    display: block;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.auth-quote p {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.quote-author {
+    color: var(--accent-gold);
+    letter-spacing: 3px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.auth-form-side {
+    flex: 0.8;
+    background: var(--primary-dark-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    border-left: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-morph {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 50px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login-logo-anim {
+    width: 60px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.4));
+    animation: pulseLogo 3s infinite ease-in-out;
+}
+
+@keyframes pulseLogo {
+    0%, 100% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.1); opacity: 1; }
+}
+
+.login-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: left;
+    padding-top: 0;
+}
+
+.login-header h2::after { display: none; }
+
+.login-header p {
+    color: rgba(255, 255, 255, 0.6);
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.input-group {
+    margin-bottom: 30px;
+}
+
+.input-group label {
+    display: block;
+    color: var(--accent-gold);
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.input-group input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 16px 20px;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.pass-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--accent-gold);
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.3s;
+}
+
+.toggle-password:hover { opacity: 1; }
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+
+.remember-me input { display: none; }
+
+.checkmark {
+    width: 14px;
+    height: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin-right: 10px;
+    position: relative;
+}
+
+.remember-me input:checked + .checkmark {
+    background: var(--accent-gold);
+    border-color: var(--accent-gold);
+}
+
+.remember-me input:checked + .checkmark::after {
+    content: '✓';
+    position: absolute;
+    font-size: 10px;
+    color: #000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.forgot-password {
+    color: var(--accent-gold);
+    text-decoration: none;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.login-btn-new {
+    width: 100%;
+    padding: 20px;
+    background: var(--accent-gold);
+    color: #000;
+    border: none;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.login-btn-new:hover {
+    background: #fff;
+    transform: scale(1.02);
+}
+
+.login-footer-reframed {
+    margin-top: 40px;
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.login-footer-reframed p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+}
+
+.signup-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.signup-link:hover { color: var(--accent-gold); }
+
+@media (max-width: 1024px) {
+    .auth-wrapper {
+        flex-direction: column;
+        overflow-y: auto;
+        height: auto;
+        min-height: 100vh;
+    }
+    .auth-visual-side {
+        flex: none;
+        height: 400px;
+        padding: 40px 20px;
+        display: flex;
+        align-items: flex-end;
+    }
+    .auth-quote p {
+        font-size: 1.5rem;
+    }
+    .quote-mark {
+        font-size: 4rem;
+    }
+    .auth-form-side {
+        flex: none;
+        padding: 40px 20px;
+        border-left: none;
+        border-top: 1px solid rgba(212, 175, 55, 0.2);
+    }
+}
+
+@media (max-width: 480px) {
+    .glass-morph { padding: 30px 20px; }
+    .login-header h2 { font-size: 2rem; }
+}
